@@ -1,0 +1,9 @@
+# requirements for Coupon Management app
+fastapi==0.123.0
+pydantic==2.12.5
+pydantic-core==2.41.5
+uvicorn==0.38.0
+starlette==0.50.0
+anyio==4.12.0
+typing-extensions==4.15.0
+
